@@ -1,0 +1,5 @@
+Informa ao Streamlit quais bibliotecas instalar.
+
+streamlit
+pandas
+plotly
