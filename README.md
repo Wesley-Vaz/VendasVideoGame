@@ -72,7 +72,7 @@ Mantenha `dashboard.py`, `vgsales_tratado.csv` e `requirements.txt` na estrutura
 
 ## Dashboard publicado
 
-[Abra o dashboard publicado no Streamlit](COLE_AQUI_O_LINK_DO_STREAMLIT)
+[Abra o dashboard publicado no Streamlit](https://vendasvideogame.streamlit.app/)
 
 ## Limitações
 
